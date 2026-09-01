@@ -14,5 +14,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-#### Let's connect:
-[<img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-%230E76A8.svg?&style=for-the-badge&logo=LinkedIn&logoColor=white" />]([https://linkedin.com/in/gazijarin](https://www.linkedin.com/in/towsifa-akhter/))
+#### Let's connect: [LinkedIn](https://www.linkedin.com/in/towsifa-akhter/)
